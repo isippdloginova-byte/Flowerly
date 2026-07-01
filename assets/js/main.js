@@ -1,0 +1,1 @@
+document.addEventListener('DOMContentLoaded',()=>{document.querySelectorAll('.card,.product,.panel,.stat').forEach((el,i)=>{el.style.opacity=0;el.style.transform='translateY(16px)';setTimeout(()=>{el.style.transition='.6s';el.style.opacity=1;el.style.transform='none'},100+i*70)})});
